@@ -1,0 +1,116 @@
+=== CANH BAO SENTIMENT — 2026-03-04 21:26 ===
+
+[ALERT] Techcombank (Ngan hang)
+  Hom nay: 10 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +1000%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] MB Bank (Ngan hang)
+  Hom nay: 10 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +1000%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Him Lam (Bat dong san)
+  Hom nay: 10 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +1000%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] VNG (Cong nghe)
+  Hom nay: 10 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +1000%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] VNPT (Cong nghe)
+  Hom nay: 10 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +1000%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Sabeco (Hang tieu dung)
+  Hom nay: 10 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +1000%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Vietcombank (Ngan hang)
+  Hom nay: 9 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +900%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] VPBank (Ngan hang)
+  Hom nay: 8 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +800%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Nam Long (Bat dong san)
+  Hom nay: 8 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +800%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Masan (Hang tieu dung)
+  Hom nay: 8 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +800%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Vinamilk (Hang tieu dung)
+  Hom nay: 7 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +700%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] PAN Group (Hang tieu dung)
+  Hom nay: 7 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +700%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] ACB (Ngan hang)
+  Hom nay: 5 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +500%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Vingroup (Bat dong san)
+  Hom nay: 5 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +500%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] FPT (Cong nghe)
+  Hom nay: 5 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +500%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Viettel (Cong nghe)
+  Hom nay: 5 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +500%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Habeco (Hang tieu dung)
+  Hom nay: 5 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +500%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] Novaland (Bat dong san)
+  Hom nay: 4 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +400%
+  Thoi diem: 2026-03-04 21:26
+
+[ALERT] MoMo (Cong nghe)
+  Hom nay: 3 tin tieu cuc
+  TB 7 ngay qua: 0.0 bai/ngay
+  Tang dot bien: +300%
+  Thoi diem: 2026-03-04 21:26
+

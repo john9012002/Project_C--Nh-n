@@ -1,0 +1,21 @@
+﻿industry,company,total,pos_pct,neg_pct,neu_pct,avg_score
+Bat dong san,Dat Xanh,10,80.0,20.0,0.0,0.7238
+Bat dong san,Novaland,10,20.0,40.0,40.0,-0.0477
+Bat dong san,Nam Long,10,20.0,80.0,0.0,-0.2033
+Bat dong san,Vingroup,6,16.7,83.3,0.0,-0.2634
+Bat dong san,Him Lam,10,0.0,100.0,0.0,-0.3088
+Cong nghe,MoMo,5,40.0,60.0,0.0,-0.0794
+Cong nghe,Viettel,5,0.0,100.0,0.0,-0.3346
+Cong nghe,FPT,5,0.0,100.0,0.0,-0.3371
+Cong nghe,VNG,10,0.0,100.0,0.0,-0.3426
+Cong nghe,VNPT,10,0.0,100.0,0.0,-0.3569
+Hang tieu dung,Vinamilk,10,30.0,70.0,0.0,-0.1462
+Hang tieu dung,Masan,10,20.0,80.0,0.0,-0.2066
+Hang tieu dung,PAN Group,10,10.0,70.0,20.0,-0.2223
+Hang tieu dung,Habeco,5,0.0,100.0,0.0,-0.3036
+Hang tieu dung,Sabeco,10,0.0,100.0,0.0,-0.3261
+Ngan hang,VPBank,10,10.0,80.0,10.0,-0.2279
+Ngan hang,ACB,5,0.0,100.0,0.0,-0.2888
+Ngan hang,MB Bank,10,0.0,100.0,0.0,-0.3046
+Ngan hang,Techcombank,10,0.0,100.0,0.0,-0.3083
+Ngan hang,Vietcombank,10,0.0,90.0,10.0,-0.3146
